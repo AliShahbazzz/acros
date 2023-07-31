@@ -84,14 +84,14 @@ const strings = {
   AGENCY_SECTION_6_TITLE: (
     <>
       Innovative Solutions, Exceptional Service: <br /> What Our Clients Are
-      Saying About Acros
+      Saying About Boosted
     </>
   ),
   AGENCY_SECTION_6_GRID: [
     {
       TITLE: "“Words of Appreciation for Team”",
       TESTIMONY:
-        "Just wanted to take a moment to say how much I’ve appreciated the entire Acros team! I love how Czar is proactive and supportive in meeting our company’s needs, and the team members with us have done great work for our clients. We’re really looking forward to growing together in the coming months and years.",
+        "Just wanted to take a moment to say how much I’ve appreciated the entire Boosted team! I love how Czar is proactive and supportive in meeting our company’s needs, and the team members with us have done great work for our clients. We’re really looking forward to growing together in the coming months and years.",
       NAME: "Abe C Chomali",
       POSITION: "Founder",
       COMPANY: "XP Strategy",
@@ -99,7 +99,7 @@ const strings = {
     {
       TITLE: "“Layered Expertise in Google Ads”",
       TESTIMONY:
-        "Experts in Google Advertising. The entire team of Acros has deep and layered expertise in using Google to its best performance levels to drive sales to e-commerce channels. We are working with Acros for 4 years now and they will play an important part in our operations in future as well.",
+        "Experts in Google Advertising. The entire team of Boosted has deep and layered expertise in using Google to its best performance levels to drive sales to e-commerce channels. We are working with Boosted for 4 years now and they will play an important part in our operations in future as well.",
       NAME: "Adam S.",
       POSITION: "Delivery Head-Retail.",
       COMPANY: "Google Advertising.",
@@ -107,7 +107,7 @@ const strings = {
     {
       TITLE: "“Efficient with Execution ”",
       TESTIMONY:
-        "It's been great working with Acros. They add great value to our Amazon Operations with their subject knowledge and execution efficiency. Acros's operational excellence has given us the confidence to grow our operations 7x in the last 2 years.",
+        "It's been great working with Boosted. They add great value to our Amazon Operations with their subject knowledge and execution efficiency. Boosted's operational excellence has given us the confidence to grow our operations 7x in the last 2 years.",
       NAME: "Elizabeth Hamilton,",
       POSITION: "VP of Adverting.",
       COMPANY: "PPC Experts.",
@@ -131,7 +131,7 @@ const strings = {
   CAREER_SECTION_4_TITLE: "Perks  ",
   CAREER_SECTION_4_DESCRIPTION: (
     <>
-      We are building a neo gen culture at Acros. With our empathetic and <br />{" "}
+      We are building a neo gen culture at Boosted. With our empathetic and <br />{" "}
       entrepreneurial practices, we are breaking all the moulds of corporate
       structure and <br /> creating a fluid workplace where creativity finds its
       flight.
@@ -176,12 +176,12 @@ const strings = {
     </>
   ),
   CONTACT_SECTION_1_GRID: [
-    { TITLE: "Email us here", DESCRIPTION: "hello@acros.co" },
+    { TITLE: "Email us here", DESCRIPTION: "hello@boosted.in" },
     { TITLE: "Call us here", DESCRIPTION: "+91 7093496194" },
     { TITLE: "Find us on" },
   ],
 
-  ABOUT_SECTION_1_TITLE: "We are Acros ",
+  ABOUT_SECTION_1_TITLE: "We are Boosted ",
   ABOUT_SECTION_1_DESCRIPTION:
     "We are a team of ex-Amazon, Google and Meta executives who make a bigger impact in the e-commerce industry via thought leadership and client servicing. A proven leader in the industry that believes in providing end-to-end advertising solutions for your business growth across multiple channels.",
   ABOUT_SECTION_2_TITLE: "Perks  ",
@@ -209,7 +209,7 @@ const strings = {
   ],
 
   ABOUT_SECTION_3_TITLE:
-    "At Acros, we believe in accelerating your brand growth with innovative marketing solutions.",
+    "At Boosted, we believe in accelerating your brand growth with innovative marketing solutions.",
   ABOUT_SECTION3_GRID: [
     {
       TITLE: "Integrity",
@@ -234,7 +234,7 @@ const strings = {
   ],
 
   HOME_SECTION_2_DESCRIPTION:
-    "Acros is world's leading E-commerce Adverstising Agency. Seasoned partners with 12+ years of experience and $10 billion advertising revenue generation across channels.  ",
+    "Boosted is world's leading E-commerce Adverstising Agency. Seasoned partners with 12+ years of experience and $10 billion advertising revenue generation across channels.  ",
 
   HOME_SECTION_3_TITLE: "Multi-Channel Advertising Partners",
   HOME_SECTION_3_DESCRIPTION: (
@@ -280,14 +280,14 @@ const strings = {
   HOME_SECTION_5_TITLE: (
     <>
       Innovative Solutions, Exceptional Service: <br /> What Our Clients Are
-      Saying About Acros
+      Saying About Boosted
     </>
   ),
   HOME_SECTION_5_GRID: [
     {
       TITLE: "“Words of Appreciation for Team”",
       TESTIMONY:
-        "Just wanted to take a moment to say how much I’ve appreciated the entire Acros team! I love how Czar is proactive and supportive in meeting our company’s needs, and the team members with us have done great work for our clients. We’re really looking forward to growing together in the coming months and years.",
+        "Just wanted to take a moment to say how much I’ve appreciated the entire Boosted team! I love how Czar is proactive and supportive in meeting our company’s needs, and the team members with us have done great work for our clients. We’re really looking forward to growing together in the coming months and years.",
       NAME: "Abe C Chomali",
       POSITION: "Founder",
       COMPANY: "XP Strategy",
@@ -295,7 +295,7 @@ const strings = {
     {
       TITLE: "“Layered Expertise in Google Ads”",
       TESTIMONY:
-        "Experts in Google Advertising. The entire team of Acros has deep and layered expertise in using Google to its best performance levels to drive sales to e-commerce channels. We are working with Acros for 4 years now and they will play an important part in our operations in future as well.",
+        "Experts in Google Advertising. The entire team of Boosted has deep and layered expertise in using Google to its best performance levels to drive sales to e-commerce channels. We are working with Boosted for 4 years now and they will play an important part in our operations in future as well.",
       NAME: "Adam S.",
       POSITION: "Delivery Head-Retail.",
       COMPANY: "Google Advertising.",
@@ -303,7 +303,7 @@ const strings = {
     {
       TITLE: "“Efficient with Execution ”",
       TESTIMONY:
-        "It's been great working with Acros. They add great value to our Amazon Operations with their subject knowledge and execution efficiency. Acros's operational excellence has given us the confidence to grow our operations 7x in the last 2 years.",
+        "It's been great working with Boosted. They add great value to our Amazon Operations with their subject knowledge and execution efficiency. Boosted's operational excellence has given us the confidence to grow our operations 7x in the last 2 years.",
       NAME: "Elizabeth Hamilton,",
       POSITION: "VP of Adverting.",
       COMPANY: "PPC Experts.",

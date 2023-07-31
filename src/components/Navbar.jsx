@@ -4,6 +4,7 @@ import { MdClose } from "react-icons/md";
 import { HiMenu } from "react-icons/hi";
 import navlogo from "../assests/acros-media/across-nav-logo.png";
 import navlogowhite from "../assests/acros-media/white-footer-logo.png";
+import boostedwhite from "../assests/boosted/boosted-white.svg";
 
 const Navbar = () => {
 
@@ -107,7 +108,8 @@ const Navbar = () => {
             </Link>
           ) : (
             <Link to="/">
-              <img src={navlogowhite} alt="Across logo" className="h-[30px]" />
+              <img src={boostedwhite} alt="Across logo" className="h-[50px]" />
+              {/* <img src={navlogowhite} alt="Across logo" className="h-[30px]" /> */}
             </Link>
           )}
         </div>

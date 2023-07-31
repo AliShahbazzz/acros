@@ -25,7 +25,7 @@ const Footer = () => {
         <div>
           <div className="flex gap-4 items-center cursor-pointer ">
             <MdOutlineMail />
-            <span>hello@across.co</span>
+            <span>hello@boosted.in</span>
           </div>
         </div>
         <div className="cursor-pointer flex text-white  gap-4  mr-10 md:items-center">
