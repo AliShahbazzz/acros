@@ -36,8 +36,10 @@ const Section1 = () => {
           className=""
         /> */}
         {/* <div className="uppercase text-white tracking-tighter text-xl	text-left font-satoshi-bold"> */}
-        <span style={styles.theateam}>The A Team</span>
-        <span style={styles.text}>of E-Commerce Advertising</span>
+        <span style={styles.theateam}>Boost Your</span>
+        <span style={styles.text}>E-Commerce Advertising</span>
+        {/* <span style={styles.theateam}>The A Team</span>
+        <span style={styles.text}>of E-Commerce Advertising</span> */}
         {/* </div> */}
       </div>
       {/* <iframe

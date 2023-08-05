@@ -21,7 +21,7 @@ const Home = () => {
       <Slider />
       <Section3 />
       <Section4 />
-      <Section5 />
+      {/* <Section5 /> */}
       <Section6 />
       <div className="flex md:flex-row md:w-screen flex-col ">
         <Section8 />
