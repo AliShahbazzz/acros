@@ -5,6 +5,7 @@ import { HiMenu } from "react-icons/hi";
 import navlogo from "../assests/acros-media/across-nav-logo.png";
 import navlogowhite from "../assests/acros-media/white-footer-logo.png";
 import boostedwhite from "../assests/boosted/boosted-white.svg";
+import boostedblack from "../assests/boosted/boosted-black-gold.svg";
 
 const Navbar = () => {
 
@@ -91,7 +92,7 @@ const Navbar = () => {
     content_style = "py-5";
     wrapper_style = "bg-black fixed z-50 top-0";
   } else {
-    content_style = "py-10"
+    content_style = "py-5"
     wrapper_style = "absolute top-0";
   }
 
@@ -104,7 +105,8 @@ const Navbar = () => {
         <div className="cursor-pointer flex items-center">
           {!activeRoute("/agency") && !activeRoute("/") ? (
             <Link to="/">
-              <img src={navlogo} alt="Across logo" className="w-3/4" />
+              <img src={boostedblack} alt="Across logo" className="h-[50px]" />
+              {/* <img src={navlogo} alt="Across logo" className="w-3/4" /> */}
             </Link>
           ) : (
             <Link to="/">

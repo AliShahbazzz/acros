@@ -106,3 +106,21 @@ body {
 .font-satoshi-regular {
   font-family: "Satoshi Variable Regular";
 }
+
+@font-face {
+  font-family: "Libre Baskerville Regular";
+  src: url("./assests/fonts/LibreBaskerville-Regular.ttf");
+}
+
+.font-libre-regular {
+  font-family: "Libre Baskerville Regular";
+}
+
+@font-face {
+  font-family: "Libre Baskerville Bold";
+  src: url("./assests/fonts/LibreBaskerville-Bold.ttf");
+}
+
+.font-libre-bold {
+  font-family: "Libre Baskerville Bold";
+}
