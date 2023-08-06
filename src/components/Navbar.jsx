@@ -24,11 +24,7 @@ const Navbar = () => {
   };
 
   const agencyStyle =
-    activeRoute("/agency") || activeRoute("/")
-      ? isScrolled
-        ? "text-black"
-        : "text-white"
-      : "";
+    activeRoute("/agency") || activeRoute("/") ? "text-white" : "";
 
   const renderMobileList = () => {
     if (open) {
@@ -124,7 +120,9 @@ const Navbar = () => {
   var wrapper_style;
   if (activeRoute("/")) {
     content_style = "py-5";
-    wrapper_style = "backdrop-blur-xl fixed z-50 top-0";
+    wrapper_style =
+      "transition duration-1000 ease-out  fixed z-50 top-0 " +
+      (isScrolled ? "bg-black" : " backdrop-blur-xl ");
   } else {
     content_style = "py-5";
     wrapper_style = "absolute top-0";
@@ -148,19 +146,7 @@ const Navbar = () => {
             </Link>
           ) : (
             <Link to="/">
-              {isScrolled ? (
-                <img
-                  src={boostedblack}
-                  alt="Across logo"
-                  className="h-[50px]"
-                />
-              ) : (
-                <img
-                  src={boostedwhite}
-                  alt="Across logo"
-                  className="h-[50px]"
-                />
-              )}
+              <img src={boostedwhite} alt="Across logo" className="h-[50px]" />
               {/* <img src={navlogowhite} alt="Across logo" className="h-[30px]" /> */}
             </Link>
           )}
