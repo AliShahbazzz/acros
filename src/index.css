@@ -124,3 +124,63 @@ body {
 .font-libre-bold {
   font-family: "Libre Baskerville Bold";
 }
+
+.gradient-heading {
+  -webkit-text-fill-color: transparent;
+  background-image: radial-gradient(
+      circle closest-corner at 42% -100%,
+      #ed9ba9,
+      rgba(237, 155, 169, 0)
+    ),
+    linear-gradient(103deg, #9076fc 10%, #61cfeb 50%, #9076fc 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+@keyframes moveBackgroundGradient {
+  0% {
+    background-position-x: 0rem;
+  }
+  100% {
+    background-position-x: 25rem;
+  }
+}
+
+.animated-gradient-heading {
+  animation-name: moveBackgroundGradient;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+
+.cc-name.large.silver-text {
+  background-image: linear-gradient(
+    90deg,
+    #fff,
+    rgba(255, 255, 255, 0.7) 30%,
+    #fff 69%,
+    rgba(255, 255, 255, 0.6)
+  );
+}
+
+.cc-name.large {
+  letter-spacing: -0.02em;
+  font-size: 18px;
+  line-height: 32px;
+}
+.silver-text {
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    #fff,
+    rgba(255, 255, 255, 0.6) 23%,
+    #fff 44%,
+    rgba(255, 255, 255, 0.6) 65%,
+    #fff 72%,
+    rgba(255, 255, 255, 0.74) 89%,
+    #fff
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+}

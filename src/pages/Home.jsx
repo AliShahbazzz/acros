@@ -12,12 +12,14 @@ import Section9 from "../components/Home/Section9";
 import Section11 from "../components/Home/Section11";
 import Slider from "../components/Slider";
 import Section10 from "../components/Home/Section10";
+import Section12 from "../components/Home/Section12";
 
 const Home = () => {
   return (
-    <div>
-      <Section1 />
-      <Section2 />
+    <>
+      {/* <Section1 />
+      <Section2 /> */}
+      <Section12 />
       <Slider />
       <Section3 />
       <Section4 />
@@ -30,7 +32,7 @@ const Home = () => {
       <Section10 />
       <Section11 />
       <Connect />
-    </div>
+    </>
   );
 };
 

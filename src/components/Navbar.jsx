@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { MdClose } from "react-icons/md";
 import { HiMenu } from "react-icons/hi";
@@ -8,7 +8,6 @@ import boostedwhite from "../assests/boosted/boosted-white.svg";
 import boostedblack from "../assests/boosted/boosted-black-gold.svg";
 
 const Navbar = () => {
-
   const Links = [
     { name: "Agency", link: "/agency" },
     { name: "About Us", link: "/about-us" },
@@ -16,6 +15,8 @@ const Navbar = () => {
     { name: "Career", link: "/career" },
     { name: "Contact", link: "/contact-us" },
   ];
+  const [isScrolled, setIsScrolled] = useState(false);
+
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const activeRoute = (routeName) => {
@@ -23,7 +24,11 @@ const Navbar = () => {
   };
 
   const agencyStyle =
-    activeRoute("/agency") || activeRoute("/") ? "text-white" : "";
+    activeRoute("/agency") || activeRoute("/")
+      ? isScrolled
+        ? "text-black"
+        : "text-white"
+      : "";
 
   const renderMobileList = () => {
     if (open) {
@@ -48,10 +53,11 @@ const Navbar = () => {
               to={link.link}
               key={index}
               className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium                 
-             ${activeRoute(link.link) === true
-                  ? " text-primary"
-                  : "font-medium text-slate-950"
-                }
+             ${
+               activeRoute(link.link) === true
+                 ? " text-primary"
+                 : "font-medium text-slate-950"
+             }
 `}
             >
               <li
@@ -86,22 +92,54 @@ const Navbar = () => {
       </div>
     );
   };
+
+  const handleScroll = () => {
+    const scrollPosition = window.scrollY;
+    const windowHeight = window.innerHeight;
+    const fullHeight = document.documentElement.scrollHeight;
+
+    // Calculate the scroll percentage
+    const scrollPercentage =
+      (scrollPosition / (fullHeight - windowHeight)) * 100;
+
+    // Check if the scroll percentage is greater than or equal to 20%
+    if (scrollPercentage >= 15) {
+      setIsScrolled(true);
+    } else {
+      setIsScrolled(false);
+    }
+  };
+
+  useEffect(() => {
+    // Attach the scroll event listener when the component mounts
+    window.addEventListener("scroll", handleScroll);
+
+    // Clean up the event listener when the component unmounts
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   var content_style;
   var wrapper_style;
   if (activeRoute("/")) {
     content_style = "py-5";
-    wrapper_style = "bg-black fixed z-50 top-0";
+    wrapper_style = "backdrop-blur-xl fixed z-50 top-0";
   } else {
-    content_style = "py-5"
+    content_style = "py-5";
     wrapper_style = "absolute top-0";
   }
 
   var wrapper_style;
 
-
   return (
     <div className={"w-screen " + wrapper_style}>
-      <div className={" md:flex items-center justify-between bg-transparent px-12 " + content_style}>
+      <div
+        className={
+          " md:flex items-center justify-between bg-transparent px-12 " +
+          content_style
+        }
+      >
         <div className="cursor-pointer flex items-center">
           {!activeRoute("/agency") && !activeRoute("/") ? (
             <Link to="/">
@@ -110,7 +148,19 @@ const Navbar = () => {
             </Link>
           ) : (
             <Link to="/">
-              <img src={boostedwhite} alt="Across logo" className="h-[50px]" />
+              {isScrolled ? (
+                <img
+                  src={boostedblack}
+                  alt="Across logo"
+                  className="h-[50px]"
+                />
+              ) : (
+                <img
+                  src={boostedwhite}
+                  alt="Across logo"
+                  className="h-[50px]"
+                />
+              )}
               {/* <img src={navlogowhite} alt="Across logo" className="h-[30px]" /> */}
             </Link>
           )}
@@ -192,9 +242,10 @@ const Navbar = () => {
           <Link
             to={"/agency"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium
-              ${activeRoute("/agency") === true
-                ? " text-primary"
-                : "font-medium text-slate-950"
+              ${
+                activeRoute("/agency") === true
+                  ? " text-primary"
+                  : "font-medium text-slate-950"
               }
 
               `}
@@ -205,9 +256,10 @@ const Navbar = () => {
           <Link
             to={"/about-us"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium
-              ${activeRoute("/about-us") === true
-                ? " text-primary"
-                : "font-medium text-slate-950"
+              ${
+                activeRoute("/about-us") === true
+                  ? " text-primary"
+                  : "font-medium text-slate-950"
               }
 
               `}
@@ -219,9 +271,10 @@ const Navbar = () => {
           <Link
             to={"/resources"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium
-              ${activeRoute("/resources") === true
-                ? " text-primary"
-                : "font-medium text-slate-950"
+              ${
+                activeRoute("/resources") === true
+                  ? " text-primary"
+                  : "font-medium text-slate-950"
               }
 
               `}
@@ -233,9 +286,10 @@ const Navbar = () => {
           <Link
             to={"/career"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium
-              ${activeRoute("/career") === true
-                ? " text-primary"
-                : "font-medium text-slate-950"
+              ${
+                activeRoute("/career") === true
+                  ? " text-primary"
+                  : "font-medium text-slate-950"
               }
 
               `}
@@ -248,9 +302,10 @@ const Navbar = () => {
           <Link
             to={"/contact-us"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium
-              ${activeRoute("/contact-us") === true
-                ? " text-primary"
-                : "font-medium text-slate-950"
+              ${
+                activeRoute("/contact-us") === true
+                  ? " text-primary"
+                  : "font-medium text-slate-950"
               }
 
               `}

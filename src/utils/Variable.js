@@ -12,7 +12,7 @@ export const PPCArr = [
     desc: "A performance-based advertising program on Walmart’s e-commerce platform that lets advertisers create targeted campaigns to expand customer reach, leveraging Walmart’s vast customer base and robust targeting options for optimized online sales.      ",
   },
   {
-    key: "Market Place PPC Ads",
+    key: "Marketplace PPC Ads",
     desc: "Marketplace PPC ads on platforms like Amazon, Walmart, eBay drive sales, enhance brand exposure, and expand customer reach. PPC campaigns are a powerful tool for promoting products, increasing sales, and achieving advertising goals.      ",
   },
   {
@@ -126,7 +126,7 @@ export const agencySpecificationsArr = [
         desc: "A performance-based advertising program on Walmart’s e-commerce platform that lets advertisers create targeted campaigns to expand customer reach, leveraging Walmart’s vast customer base and robust targeting options for optimized online sales.      ",
       },
       {
-        key: "Market Place PPC Ads",
+        key: "Marketplace PPC Ads",
         desc: "Marketplace PPC ads on platforms like Amazon, Walmart, eBay drive sales, enhance brand exposure, and expand customer reach. PPC campaigns are a powerful tool for promoting products, increasing sales, and achieving advertising goals.      ",
       },
       {
@@ -213,10 +213,6 @@ export const agencySpecificationsArr = [
       },
       {
         key: "InMobi",
-        desc: "Partner Network Access refers to the strategic planning, execution, and monitoring of marketing or advertising campaigns to achieve specific objectives. It involves overseeing the entire lifecycle of a campaign, from conceptualization and development to implementation and analysis",
-      },
-      {
-        key: "And Many More ...",
         desc: "Partner Network Access refers to the strategic planning, execution, and monitoring of marketing or advertising campaigns to achieve specific objectives. It involves overseeing the entire lifecycle of a campaign, from conceptualization and development to implementation and analysis",
       },
     ],

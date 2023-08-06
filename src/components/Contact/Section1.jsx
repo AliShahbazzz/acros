@@ -22,12 +22,12 @@ const Section1 = () => {
               </a>
             </p>
           </div>
-          <div className="flex-col">
+          {/* <div className="flex-col">
             <p className=" mb-6 font-satoshi-bold md:text-subtitle-basic text-subtitle-basic-mv">
               {strings.CONTACT_SECTION_1_GRID[1].TITLE}
             </p>
             <p className="">{strings.CONTACT_SECTION_1_GRID[1].DESCRIPTION}</p>
-          </div>
+          </div> */}
           <div className="flex-col">
             <p className=" mb-6 font-satoshi-bold md:text-subtitle-basic text-subtitle-basic-mv">
             {strings.CONTACT_SECTION_1_GRID[2].TITLE}

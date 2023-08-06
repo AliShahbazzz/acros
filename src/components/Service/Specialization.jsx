@@ -42,8 +42,8 @@ const Specialization = () => {
         </p>
 
         <div className=" grid md:grid-cols-4 grid-cols-1 gap-8 text-white">
-          <div className="shadow-3xl cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization1.jpg?alt=media&token=709115d8-945c-46f8-b091-443cccd0cbab')] backdrop-opacity-70 bg-cover  rounded-[15px] h-[450px]  flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left hover:bg-opacity-90">
-            <div className="shadow-3xl md:text-title-basic text-title-basic-mv font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] backdrop:blur-[55px] h-full w-[100%] rounded-[15px]">
+          <div onClick={() => clickHandler(0)} className="shadow-3xl cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization1.jpg?alt=media&token=709115d8-945c-46f8-b091-443cccd0cbab')] bg-cover  rounded-[15px] h-[450px]  flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left">
+            <div className="shadow-3xl md:text-title-basic text-title-basic-mv font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] h-full w-[100%] rounded-[15px]">
               PPC Ads
               <p className="leading 10 tracking-wider md:text-desc-basic text-desc-basic-mv  mt-4">
                 Subject matter experts to have leverage in marketplace and D2C
@@ -63,8 +63,8 @@ const Specialization = () => {
             </div>
           </div>
 
-          <div className="shadow-3xl  cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization2.jpg?alt=media&token=c51d0711-c52c-4d5f-95c4-045bdcd0531f')] backdrop-opacity-70 bg-cover  rounded-[15px] h-[450px] md:mt-24 flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left hover:bg-opacity-90">
-            <div className="md:text-title-basic text-title-basic font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] backdrop:blur-[55px] h-full w-[100%] rounded-[15px]">
+          <div onClick={() => clickHandler(1)} className="shadow-3xl  cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization2.jpg?alt=media&token=c51d0711-c52c-4d5f-95c4-045bdcd0531f')] bg-cover  rounded-[15px] h-[450px] md:mt-24 flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left">
+            <div className="md:text-title-basic text-title-basic font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] h-full w-[100%] rounded-[15px]">
               Paid Social Ads
               <p className="leading 10 tracking-wider mt-4 md:text-desc-basic text-desc-basic-mv">
                 Skilled advertisers to leverage social media platforms to
@@ -84,8 +84,8 @@ const Specialization = () => {
             </div>
           </div>
 
-          <div className=" shadow-3xl cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization3.jpg?alt=media&token=2eae8cd6-7152-4747-ac90-29a3e1ae08fb')] bg-cover rounded-[15px] h-[450px] md:mt-14 flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left">
-            <div className="md:text-title-basic text-title-basic-mv font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] backdrop:blur-[55px] h-full w-[100%] rounded-[15px]">
+          <div onClick={() => clickHandler(2)} className=" shadow-3xl cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization3.jpg?alt=media&token=2eae8cd6-7152-4747-ac90-29a3e1ae08fb')] bg-cover rounded-[15px] h-[450px] md:mt-14 flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left">
+            <div className="md:text-title-basic text-title-basic-mv font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] h-full w-[100%] rounded-[15px]">
               DSP Ads
               <p className="leading 10 tracking-wider md:text-desc-basic text-desc-basic-mv  mt-4">
                 Seasoned advertisers with in-depth knowledge and proven results
@@ -104,8 +104,8 @@ const Specialization = () => {
               )}
             </div>
           </div>
-          <div className="shadow-3xl  cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization4.jpg?alt=media&token=5643a72a-2c8f-4995-84a4-22c0b144e716')] bg-cover rounded-[15px] h-[450px]  flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left">
-            <div className="text-title-basic font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] backdrop:blur-[55px] h-full w-[100%] rounded-[15px]">
+          <div onClick={() => clickHandler(3)} className="shadow-3xl  cursor-pointer bg-black bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fspecialization4.jpg?alt=media&token=5643a72a-2c8f-4995-84a4-22c0b144e716')] bg-cover rounded-[15px] h-[450px]  flex flex-col justify-end hover:transition-all ease-in-out hover:scale-105 duration-150  text-left">
+            <div className="text-title-basic font-satoshi-bold px-10 text-left flex flex-col justify-center bg-[#222f33b5] h-full w-[100%] rounded-[15px]">
               Native Ads
               <p className="leading 10 tracking-wider mt-4 md:text-desc-basic text-desc-basic-mv">
                 Proficient media buyers to build synergy with PPC, Social, and

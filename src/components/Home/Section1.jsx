@@ -82,13 +82,13 @@ const styles = {
     transform: "translate3d(0px, 0px, 0px)",
   },
   theateam: {
-    fontSize: "clamp(2rem, 0.6737rem + 8vw, 10rem)",
+    fontSize: "clamp(2rem, 4vw, 10rem)",
     fontWeight: 300,
     lineHeight: 1.2,
     letterSpacing: "-0.01em",
   },
   text: {
-    fontSize: "clamp(2rem, 0.1rem + 3vw, 10rem)",
+    fontSize: "clamp(2rem, 2vw, 10rem)",
     fontWeight: 300,
     lineHeight: 1.2,
     letterSpacing: "-0.01em",
