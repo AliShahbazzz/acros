@@ -234,7 +234,7 @@ const strings = {
   ],
 
   HOME_SECTION_2_DESCRIPTION:
-    "Boosted is world's leading E-commerce Agency. Seasoned partners with 12+ years of experience and $10 billion advertising revenue generation across channels.  ",
+    "World's leading E-commerce Agency with 12+ years of experience and $10 billion in advertising revenue generation across channels.",
 
   HOME_SECTION_3_TITLE: "Multi-Channel Advertising Partners",
   HOME_SECTION_3_DESCRIPTION: (

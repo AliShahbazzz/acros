@@ -99,7 +99,7 @@ const Navbar = () => {
       (scrollPosition / (fullHeight - windowHeight)) * 100;
 
     // Check if the scroll percentage is greater than or equal to 20%
-    if (scrollPercentage >= 15) {
+    if (scrollPercentage >= 12) {
       setIsScrolled(true);
     } else {
       setIsScrolled(false);
@@ -121,7 +121,7 @@ const Navbar = () => {
   if (activeRoute("/")) {
     content_style = "py-5";
     wrapper_style =
-      "transition duration-1000 ease-out  fixed z-50 top-0 " +
+      "transition duration-800 ease-out  fixed z-50 top-0 " +
       (isScrolled ? "bg-black" : " backdrop-blur-xl ");
   } else {
     content_style = "py-5";

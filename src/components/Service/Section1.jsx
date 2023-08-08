@@ -6,7 +6,7 @@ const Section1 = () => {
   return (
     <div className="w-screen h-fit md:text-desc-basic text-desc-basic-mv">
       <div
-        className="h-fit 
+        className="min-h-[750px]
       md:pt-[200px]
       pt-[150px]
       py-32 px-[10%] text-white
@@ -14,7 +14,7 @@ const Section1 = () => {
        bg-[url('https://firebasestorage.googleapis.com/v0/b/acros-resources.appspot.com/o/Acros-files%2Fearthbg.jpg?alt=media&token=ecbe34ca-d6fb-4724-a0ee-7216ac4e8df2')] 
       "
       >
-        <div className="h-[100%] font-satoshi-bold text-left  md:text-title-large text-title-large-mv">
+        <div className="font-satoshi-bold text-left  md:text-title-large text-title-large-mv">
           <p>{strings.AGENCY_SECTION_1_TITLE}</p>
           <p className="md:text-subtitle-basic text-subtitle-basic-mv  mb-8">
             {strings.AGENCY_SECTION_1_SUBTITLE}
@@ -24,16 +24,16 @@ const Section1 = () => {
           <p className="mt-6 leading-relaxed font-satoshi-bold ">
             {strings.AGENCY_SECTION_1_DESCRIPTION}
           </p>
-          <p className="mt-6 leading-relaxed font-satoshi-bold ">
+          {/* <p className="mt-6 leading-relaxed font-satoshi-bold ">
             {strings.AGENCY_SECTION_1_DESCRIPTION}
-          </p>
+          </p> */}
         </div>
       </div>
       <Slider />
       <div className="w-full flex md:flex-row flex-col items-center justify-center  px-[10%]  my-24">
         <div className=" w-full text-left">
-          <div className="md:w-[70%]">
-            <p className="md:w-[80%] w-full md:text-title-large text-title-large-mv font-satoshi-bold mb-8 leading-snug tracking-tight">
+          <div className="md:w-[100%]">
+            <p className="md:w-[100%] w-full md:text-title-large text-title-large-mv font-satoshi-bold mb-8 leading-snug tracking-tight">
               {strings.AGENCY_SECTION_2_TITLE}{" "}
             </p>
 
