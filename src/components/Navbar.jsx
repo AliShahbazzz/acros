@@ -11,7 +11,7 @@ const Navbar = () => {
   const Links = [
     { name: "Agency", link: "/agency" },
     { name: "About Us", link: "/about-us" },
-    { name: "Resources", link: "/resources" },
+    // { name: "Resources", link: "/resources" },
     { name: "Career", link: "/career" },
     { name: "Contact", link: "/contact-us" },
   ];
@@ -254,7 +254,7 @@ const Navbar = () => {
               {"About us"}
             </li>
           </Link>
-          <Link
+          {/* <Link
             to={"/resources"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium
               ${
@@ -268,7 +268,7 @@ const Navbar = () => {
             <li className={`bg-transparent md:ml-8 ${agencyStyle}`}>
               {"Resources"}
             </li>
-          </Link>
+          </Link> */}
           <Link
             to={"/career"}
             className={`text-lg hover:text-primary text-slate-950 duration-200 font-satoshi-medium

@@ -17,6 +17,7 @@ import { useEffect } from "react";
 import { useState } from "react";
 import { getMiddleware } from "./middleware";
 import Banner3 from "./pages/Banner3";
+import FooterBlack from "./components/FooterBlack";
 
 
 function App() {
@@ -88,10 +89,10 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about-us" element={<AboutUs />} />
           <Route path="/contact-us" element={<Contact />} />
-          <Route
+          {/* <Route
             path="/resources"
             element={<Resources blogs={blogs} articles={articles} cs={cs} />}
-          />
+          /> */}
           <Route path="/career" element={<Career />} />
           <Route path="/agency" element={<Agency />} />
           <Route path="/operations" element={<Operations />} />
@@ -110,6 +111,7 @@ function App() {
         </Routes>
       </div>
       {/* <Footer /> */}
+      <FooterBlack />
     </Router>
   );
 }

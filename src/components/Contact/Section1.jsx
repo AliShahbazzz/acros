@@ -30,13 +30,14 @@ const Section1 = () => {
           </div> */}
           <div className="flex-col">
             <p className=" mb-6 font-satoshi-bold md:text-subtitle-basic text-subtitle-basic-mv">
-            {strings.CONTACT_SECTION_1_GRID[2].TITLE}
+              {strings.CONTACT_SECTION_1_GRID[2].TITLE}
             </p>
             <div className="flex justify-around">
               <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://www.facebook.com/people/Acros/100066930852884/"
+                // href="https://www.facebook.com/people/Acros/100066930852884/"
+                href="https://www.facebook.com/Boosted-100464635109575"
                 className="flex items-center gap-4  cursor-pointer  mb-2"
               >
                 <FaFacebook className="text-center text-[22px]" />
@@ -45,7 +46,8 @@ const Section1 = () => {
               <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://www.instagram.com/acros.advertising/"
+                // href="https://www.instagram.com/acros.advertising/"
+                href="https://www.instagram.com/boosted.ecommerce/"
                 className="flex items-center gap-4  cursor-pointer  mb-2 "
               >
                 <BsInstagram className="text-center text-[22px] " />
@@ -54,7 +56,8 @@ const Section1 = () => {
               <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://www.linkedin.com/company/acros-advertising/"
+                // href="https://www.linkedin.com/company/acros-advertising/"
+                href="https://www.linkedin.com/company/boosted-in/"
                 className="flex items-center gap-4  cursor-pointer  mb-2"
               >
                 <AiFillLinkedin className="text-center text-[22px] " />
