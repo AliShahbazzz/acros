@@ -1,25 +1,21 @@
-import axios from "axios";
 import React, { useEffect, useState } from "react";
-import { Route, Routes, useLocation, useNavigate } from "react-router";
-import ResourceUpdateForm from "./ResourceUpdateForm";
-import ResourceNewForm from "./ResourceNewForm";
-import { deleteMiddleware, getMiddleware } from "../../middleware";
-const parse = require("html-react-parser");
+import { getMiddleware } from "../../middleware";
 
 const FormPage = () => {
   const [forms, setForms] = useState([]);
-  const [showTable, setShowTable] = useState(true);
 
   useEffect(() => {
     const callback = (res) => {
       setForms(res.data.formData);
     };
-    setShowTable(true);
     getMiddleware("/form/all", callback, true);
-  }, [showTable]);
+  }, []);
 
   const dateFormat = (val) => {
-   return val.toString().split("T")[0];
+    if (val) {
+      return val.toString().split("T")[0];
+    }
+    return "";
   };
 
   return (
@@ -28,65 +24,66 @@ const FormPage = () => {
         Forms Page
       </h2>
 
-      {showTable && (
-        <div className="container mx-auto px-4 sm:px-8">
-          <div className="py-8">
-            <div>
-              <h2 className="text-2xl font-semibold leading-tight">
-                Forms Data
-              </h2>
-            </div>
-            <div className="-mx-4 sm:-mx-8 px-4 sm:px-8 py-4 overflow-x-auto">
-              <div className="inline-block min-w-full shadow-md rounded-lg overflow-hidden">
-                <table className="min-w-full leading-normal">
-                  <thead>
-                    <tr>
-                      <th
-                        className={`break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider`}
-                      >
-                        Date
-                      </th>
-                      <th
-                        className={`break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider`}
-                      >
-                        Category
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Resume
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Name
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Email
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Phone Number
-                      </th>
-                      <th className="w-[500px] px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Tell us about yourself
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Website
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Position
-                      </th>
-                      <th className=" break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Qualification
-                      </th>
-                      <th className=" break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        Experience
-                      </th>
-                      <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
-                        City
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {forms.map((item, index) => (
+      <div className="container mx-auto px-4 sm:px-8">
+        <div className="py-8">
+          <div>
+            <h2 className="text-2xl font-semibold leading-tight">Forms Data</h2>
+          </div>
+          <div className="-mx-4 sm:-mx-8 px-4 sm:px-8 py-4 overflow-x-auto">
+            <div className="inline-block min-w-full shadow-md rounded-lg overflow-hidden">
+              <table className="min-w-full leading-normal">
+                <thead>
+                  <tr>
+                    <th
+                      className={`break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider`}
+                    >
+                      Date
+                    </th>
+                    <th
+                      className={`break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider`}
+                    >
+                      Category
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Resume
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Name
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Email
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Phone Number
+                    </th>
+                    <th className="w-[500px] px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Tell us about yourself
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Website
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Position
+                    </th>
+                    <th className=" break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Qualification
+                    </th>
+                    <th className=" break-words px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      Experience
+                    </th>
+                    <th className="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-700 uppercase tracking-wider">
+                      City
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {forms &&
+                    forms.map((item, index) => (
                       <tr>
-                        <td key={index} className="px-5 py-5 border-b border-gray-200 bg-white text-sm">
+                        <td
+                          key={index}
+                          className="px-5 py-5 border-b border-gray-200 bg-white text-sm"
+                        >
                           <p className="text-gray-900 whitespace-no-wrap">
                             {dateFormat(item.createdAt)}
                           </p>
@@ -156,13 +153,12 @@ const FormPage = () => {
                         </td>
                       </tr>
                     ))}
-                  </tbody>
-                </table>
-              </div>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 };
