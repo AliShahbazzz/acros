@@ -29,10 +29,10 @@ const Section1 = () => {
             <p className="">{strings.CONTACT_SECTION_1_GRID[1].DESCRIPTION}</p>
           </div> */}
           <div className="flex-col">
-            <p className=" mb-6 font-satoshi-bold md:text-subtitle-basic text-subtitle-basic-mv">
+            {/* <p className=" mb-6 font-satoshi-bold md:text-subtitle-basic text-subtitle-basic-mv">
               {strings.CONTACT_SECTION_1_GRID[2].TITLE}
-            </p>
-            <div className="flex justify-around">
+            </p> */}
+            {/* <div className="flex justify-around">
               <a
                 target="_blank"
                 rel="noreferrer"
@@ -41,7 +41,6 @@ const Section1 = () => {
                 className="flex items-center gap-4  cursor-pointer  mb-2"
               >
                 <FaFacebook className="text-center text-[22px]" />
-                {/* {" Facebook"} */}
               </a>
               <a
                 target="_blank"
@@ -51,7 +50,6 @@ const Section1 = () => {
                 className="flex items-center gap-4  cursor-pointer  mb-2 "
               >
                 <BsInstagram className="text-center text-[22px] " />
-                {/* {"Instagram"} */}
               </a>
               <a
                 target="_blank"
@@ -61,9 +59,8 @@ const Section1 = () => {
                 className="flex items-center gap-4  cursor-pointer  mb-2"
               >
                 <AiFillLinkedin className="text-center text-[22px] " />
-                {/* {"LinkedIn"} */}
               </a>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

@@ -80,33 +80,33 @@ const FooterBlack = () => {
             </li>
             <li>
               {/* <a href="https://www.facebook.com/people/Acros/100066930852884/"> */}
-              <a
+              {/* <a
                 target="_blank"
                 rel="noreferrer"
                 href="https://www.facebook.com/Boosted-100464635109575"
               >
                 Facebook
-              </a>
+              </a> */}
             </li>
             <li>
               {/* <a href="https://www.instagram.com/acros.advertising/"> */}
-              <a
+              {/* <a
                 target="_blank"
                 rel="noreferrer"
                 href="https://www.instagram.com/boosted.ecommerce/"
               >
                 Instagram
-              </a>
+              </a> */}
             </li>
             <li>
               {/* <a href="https://www.linkedin.com/company/acros-advertising/"> */}
-              <a
+              {/* <a
                 target="_blank"
                 rel="noreferrer"
                 href="https://www.linkedin.com/company/boosted-in/"
               >
                 LinkedIn
-              </a>
+              </a> */}
             </li>
           </ul>
         </div>
