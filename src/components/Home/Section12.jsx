@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const Section12 = () => {
   return (
-    <div className="w-screen bg-black relative  h-[100vh]">
+    <div className="w-screen bg-black relative  h-[100vh] overflow-hidden">
       <video
         width="auto"
         className="max-w-fit"
@@ -21,15 +21,15 @@ const Section12 = () => {
         />
       </video>
       <div className=" absolute top-0 bottom-0 left-0 right-0 text-center flex flex-col  px-12 justify-center text-center items-center">
-        <div className="text-7xl font-extrabold leading-10 text-[#ffffffe0] leading-[80px] mb-[14px]">
+        <div className="md:text-7xl font-extrabold leading-normal text-[#ffffffe0] md:leading-[80px] mb-[14px]  text-title-extra-large-mv">
           Boost Your <br />
           <span className="gradient-heading animated-gradient-heading">
             E-Commerce Advertising
           </span>
         </div>
-        <h3 className="cc-name large silver-text w-[40%]">
+        <span className="cc-name large silver-text md:w-[40%] md:leading-[32px] md:text-[18px] text-[15px] ">
           {strings.HOME_SECTION_2_DESCRIPTION}
-        </h3>
+        </span>
 
         <Link to={"/contact-us"}>
           <button
